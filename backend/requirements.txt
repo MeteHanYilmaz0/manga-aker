@@ -1,0 +1,16 @@
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+python-multipart==0.0.20
+websockets==14.1
+torch>=2.1.0
+torchvision>=0.16.0
+Pillow>=10.0.0
+opencv-python>=4.9.0
+moviepy>=1.0.3
+numpy>=1.24.0
+aiofiles>=23.2.1
+huggingface-hub>=0.26.0
+transformers>=4.46.0
+python-dotenv>=1.0.1
+fal-client>=0.5.9
+requests>=2.32.3
